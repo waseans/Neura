@@ -1,0 +1,5 @@
+# Ignore the Python Virtual Environment
+backend/venv/
+
+# Ignore the environment variables file
+.env
